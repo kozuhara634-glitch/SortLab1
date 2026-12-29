@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="uk">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SortLab — лабораторія сортування</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="header">
+        <a href="#" class="logo">Sort<span>Lab</span>.</a>
+        <nav>
+            <a href="#about">Про проєкт</a>
+            <a href="#laboratory">Лабораторія</a>
+            <a href="#algorithm">Алгоритм</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero" id="about">
+            <p class="tag">ІНТЕРАКТИВНА ЛАБОРАТОРІЯ</p>
+            <h1>Побач, як працює<br><span>сортування</span></h1>
+            <p class="hero-text">
+                Досліджуй алгоритми, спостерігай за переміщенням чисел
+                та дізнавайся, як комп'ютер упорядковує інформацію.
+            </p>
+            <a href="#laboratory" class="main-button">Почати дослідження ↓</a>
+        </section>
+
+        <section class="laboratory" id="laboratory">
+            <div class="section-heading">
+                <div>
+                    <p class="tag">01 / ПРАКТИКА</p>
+                    <h2>Лабораторія сортування</h2>
+                </div>
+                <span class="algorithm-label">BUBBLE SORT</span>
+            </div>
+
+            <div class="workspace">
+                <div class="chart" id="chart"></div>
+
+                <div class="controls">
+                    <button id="newArray">Новий масив</button>
+                    <button id="start">Старт</button>
+                    <button id="pause">Пауза</button>
+                    <button id="step">Один крок</button>
+                    <button id="reset">Скинути</button>
+                </div>
+
+                <div class="settings">
+                    <label for="count">Кількість чисел: <span id="countValue">15</span></label>
+                    <input type="range" id="count" min="5" max="30" value="15">
+
+                    <label for="speed">Швидкість: <span id="speedValue">500</span> мс</label>
+                    <input type="range" id="speed" min="100" max="1000" value="500" step="100">
+                </div>
+            </div>
+
+            <div class="statistics">
+                <div class="stat-card">
+                    <span>Порівняння</span>
+                    <strong id="comparisons">0</strong>
+                </div>
+                <div class="stat-card">
+                    <span>Перестановки</span>
+                    <strong id="swaps">0</strong>
+                </div>
+                <div class="stat-card">
+                    <span>Статус</span>
+                    <strong id="status">Очікування</strong>
+                </div>
+            </div>
+        </section>
+
+        <section class="algorithm" id="algorithm">
+            <p class="tag">02 / ТЕОРІЯ</p>
+            <h2>Що таке Bubble Sort?</h2>
+            <p>
+                Bubble Sort — це алгоритм сортування, який порівнює
+                сусідні елементи між собою. Якщо вони розташовані
+                неправильно, алгоритм міняє їх місцями.
+            </p>
+            <p>
+                Такі дії повторюються, поки всі числа не будуть
+                розташовані від найменшого до найбільшого.
+            </p>
+        </section>
+    </main>
+
+    <footer>
+        <p>SortLab · Інтерактивне дослідження алгоритмів</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
